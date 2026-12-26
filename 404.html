@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page Not Found — Ratna Singh</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script>
+    try {
+      if (localStorage.getItem('rs-theme') === 'dark') {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <main class="container" style="min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 1rem;">
+    <p class="eyebrow">404</p>
+    <h1 class="hero-title" style="margin: 0;">This page isn’t available.</h1>
+    <p class="hero-subtitle" style="margin: 0 0 0.5rem;">
+      The link may be outdated or moved. Return to the main portfolio to explore projects, research interests, and contact details.
+    </p>
+    <a href="/" class="btn btn-primary">Back to Portfolio</a>
+  </main>
+</body>
+</html>
